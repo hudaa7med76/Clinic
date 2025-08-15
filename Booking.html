@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="book">
+        <h1>Booking appointments</h1>
+        <form id="styleform">
+            <table id="styletable">
+                <tr>
+                    <td>
+                        <label>Name</label>
+                    </td>
+                    <td>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Age</label>
+                    </td>
+                    <td>
+                        <input type="number" id="age" placeholder="Your age" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Phone</label>
+                    </td>
+                    <td>
+                        <input type="number" id="phone" placeholder="Enter your mobile number" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Location</label>
+                    </td>
+                    <td>
+                        <input type="text" id="location" placeholder="Location" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Choose :</label>
+                    </td>
+                    <td>
+                        <select id="type" required>
+                            <option value=""> Select </option>
+                            <option value="appointment">appointment</option>
+                            <option value="follow-up">follow-up</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <button type="submit">Book Now</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

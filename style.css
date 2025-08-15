@@ -1,0 +1,47 @@
+h1{
+  color: darkcyan;
+  font-size: 400%;
+  font-style: italic;
+}
+body{
+  background-image: url(photo/bgdoctor.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  text-align: center;
+  margin: 100px;
+  }
+#first{
+  padding: 20px;
+  display: inline-block;
+  border: 7px solid darkcyan;
+  border-radius: 10px;
+  font-size: 100%;
+  background-color: beige;
+}
+#booking{
+  background-color: darkcyan;
+  color: beige;
+  border-radius: 7px;
+  padding: 5px;
+}
+#Inquiry{
+  background-color: darkcyan;
+  color: beige;
+  border-radius: 7px;
+  padding: 5px;
+}
+#para{
+  font-size: larger;
+}
+#book{
+  background-color: beige;
+}
+table{
+  margin: auto;
+  padding: 20px;
+}
+textarea{ 
+  margin: auto;
+  width: 350px;
+  height: 150px;
+}
